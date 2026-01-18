@@ -10,8 +10,6 @@
 
 - 🤝 I'm looking for help with **Development Starlink**
 
-- 💬 Ask me about **Rust TypeScript C++ Zig Go C# Java Python React SolidJS**
-
 - 📫 How to reach me **zhang.xichang@outlook.com**
 
 - ⚡ Fun fact **People die when they are killed.**

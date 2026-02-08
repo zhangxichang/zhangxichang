@@ -2,13 +2,13 @@
 
 ### A budding Typescript developer
 
-- 🔭 I'm currently working on **Starlink**
+- 🔭 I'm currently working on **Pupu**
 
 - 🌱 I'm currently learning **Rust TypeScript C++ Zig Go C# Java Python React SolidJS**
 
-- 👯 I'm looking to collaborate on **Starlink**
+- 👯 I'm looking to collaborate on **Pupu**
 
-- 🤝 I'm looking for help with **Development Starlink**
+- 🤝 I'm looking for help with **Development Pupu**
 
 - 📫 How to reach me **zhang.xichang@outlook.com**
 

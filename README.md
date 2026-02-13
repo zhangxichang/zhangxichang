@@ -1,6 +1,6 @@
 # Hi 👋, I'm XiChang Zhang
 
-### A budding Typescript developer
+### A budding Rust developer
 
 - 🔭 I'm currently working on **Pupu**
 

@@ -12,6 +12,4 @@
 
 - 📫 How to reach me **zhang.xichang@outlook.com**
 
-- ⚡ Fun fact **People die when they are killed.**
-
 - 👨‍💻 All of my projects are available at **[https://zhangxichang.com](https://zhangxichang.com)**

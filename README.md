@@ -8,8 +8,6 @@
 
 ## ✨ 关于我
 
-- 👤 **名字：** 张喜昌
-- ⚔️ **职业：** 全栈开发
 - 🌱 **正在学习：** C#、Java、Zig
 - 📫 **邮箱：** zhang.xichang@foxmail.com
 - 🌐 **博客：** [zhangxichang.com](https://zhangxichang.com)
